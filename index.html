@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>OxyMag | Magazine & Digital Agency</title>
+<link rel="icon" type="image/jpeg" href="oxymag.jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f4f4;color:#333}
+header{background:#b3001b;color:#fff;text-align:center;padding:50px 20px}
+header img{width:120px;margin-bottom:15px}
+nav{background:#222;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold}
+section{padding:60px 20px;max-width:1100px;margin:auto}
+h2{color:#b3001b;margin-bottom:20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+.card img{width:100%;border-radius:5px}
+.btn{display:inline-block;margin-top:10px;background:#b3001b;color:#fff;padding:10px 20px;border-radius:5px;text-decoration:none}
+footer{background:#222;color:#fff;text-align:center;padding:20px}
+iframe{width:100%;height:500px;border:none}
+/* === ANIMATION AU SCROLL === */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* === CARTES SERVICES DYNAMIQUES === */
+.service-card {
+    background: #fafafa;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+    color: #8b1c1c;
+    margin-bottom: 10px;
+}
+
+.magazines-links {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.btn-magazines {
+    background: #8b1c1c;
+    color: #fff;
+    padding: 14px 25px;
+    font-size: 17px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Liste TOUJOURS visible */
+.magazines-list {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.magazines-list li {
+    margin: 15px 0;
+}
+
+.magazines-list a {
+    text-decoration: none;
+    color: #8b1c1c;
+    font-weight: bold;
+}
+
+.magazines-list a:hover {
+    text-decoration: underline;
+}
+
+.magazines-section {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+.magazines-section h2 {
+    text-align: center;
+    color: #8b1c1c;
+    margin-bottom: 40px;
+}
+
+.magazine-category {
+    background: #fafafa;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.magazine-category h3 {
+    color: #8b1c1c;
+    margin-bottom: 15px;
+}
+
+.magazine-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.magazine-category li {
+    margin: 12px 0;
+}
+
+.magazine-category a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+.magazine-category a:hover {
+    color: #8b1c1c;
+    text-decoration: underline;
+}
+body { min-height: 200vh; }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="oxymag.jpeg" alt="OxyMag Logo">
+    <h1>OxyMag</h1>
+    <p>Magazine & Digital Agency – Sur mesure</p>
+    <p>De l’édition à la visibilité digitale</p>
+</header>
+
+<nav>
+    <a href="#magazines">Magazines</a>
+    <a href="#publicites">Publicités</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="reveal">  <!-- OBLIGATOIRE -->
+<h2>À propos</h2>
+<p style="text-align:center;max-width:800px;margin:auto">
+OxyMag est une agence spécialisée dans la création de magazines personnalisés,
+la promotion des talents et la visibilité digitale des marques, artistes et projets culturels.
+</p>
+</section>
+
+<section>
+<h2>Nos services</h2>
+<div class="magazine-category">
+<div class="card">📖 Magazines personnalisés</div>
+<div class="card">🎯 Branding & image de marque</div>
+<div class="card">📢 Marketing digital</div>
+<div class="card">🎨 Conception visuelle</div>
+<div class="card">📰 Storytelling éditorial</div>
+</div>
+</section>
+
+<!-- MAGAZINES -->
+<section id="magazines">
+<h2>Nos magazines</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Mama Depsy – Édition 001</h3>
+<iframe src="pasteurstephanengwasi.pdf"></iframe>
+<a class="btn" href="pasteurstephanengwasi.pdf" target="_blank">Lire en plein écran</a>
+</div>
+
+<div class="grid">
+<div class="card">
+<h3>Pasteur Stephane NGWASI</h3>
+<iframe src="mamadepsy.pdf"></iframe>
+<a class="btn" href="mamadepsy.pdf" target="_blank">Lire en plein écran</a>
+</div>
+</section>
+<!-- DUPLIQUE CE BLOC POUR AJOUTER UN MAGAZINE -->
+<!--
+<div class="card">
+<h3>Titre du magazine</h3>
+<iframe src="tonmagazine.pdf"></iframe>
+<a class="btn" href="tonmagazine.pdf" target="_blank">Lire en plein écran</a>
+</div>
+-->
+
+<!-- MAGAZINES PAR TYPE -->
+<section class="magazines-section">
+
+    <h2>📚 Autres Magazines </h2>
+
+    <!-- TYPE 1 -->
+    <div class="magazine-category">
+        <h3>🎭 Culture & Arts</h3>
+        <ul>
+            <li>
+                <a href="mamadepsy.pdf" target="_blank">
+                    MAMA DEPSY : LA REVELATION D'UN TALENT GUIDE PAR LA FOI (PDF)
+                </a>
+            </li>
+            <li>
+                <a href="lysabindu.pdf" target="_blank">
+                    LYSA BINDU : UNE ARTISTE VERTE QUI PARLE A LA TERRE
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- TYPE 2 -->
+    <div class="magazine-category">
+        <h3>🎨 Mode & Création</h3>
+        <ul>
+            <li>
+                <a href="lysa.pdf" target="_blank">
+                    MAGAZINE TEMOIGNAGE (PDF)
+                </a>
+            </li>
+
+<li>
+                <a href="lysa 2.pdf" target="_blank">
+                    JOYEUX ANNIVERSAIRE (PDF)
+                </a>
+            </li>
+            <li>
+                <a href="pasteurstephanengwasi.pdf" target="_blank">
+                    PASTEUR STEPHANE NGWASI : UNE RENCONTRE NEE DANS LE SILENCE DEVENUE UNE EVIDENCE ECRITE PAR DIEU
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- TYPE 3 -->
+    <div class="magazine-category">
+        <h3>💼 Business & Innovation</h3>
+        <ul>
+            <li>
+                <a href="magazines/oxymag-business-01.pdf" target="_blank">
+                    OxyMag – Business & Innovation | Édition 01 (PDF)
+                </a>
+            </li>
+        </ul>
+    </div>
+
+</section>
+
+
+
+</div>
+</section>
+
+<!-- PUBLICITÉS & ACTUALITÉS -->
+<section id="publicites">
+<h2>Publicités & Actualités</h2>
+
+<div class="grid">
+<div class="card">
+<img src="mamadepsy.jpeg" alt="Publicité">
+<h3>Le prochain numéro d’OxyMag arrive très bientôt.
+</h3>
+<p>En couverture : Mama Depsy ✨
+La révélation d’un talent guidé par la foi.
+
+📖 Une histoire vraie. Une inspiration.
+⏳ Restez connectés.</p>
+<a class="btn" href="https://wa.me/243846445407">Nous contacter</a>
+</div>
+
+<div class="card">
+    <img src="lancement.jpeg" alt="Publicité">
+<h3>Actualité</h3>
+<p><strong>Lancement officiel d’OxyMag</strong><br>
+OxyMag démarre ses activités pour accompagner artistes et marques.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" style="text-align:center">
+<h2>Contact</h2>
+<p>📞 +243 846 445 407</p>
+<a class="btn" href="https://wa.me/243846445407">WhatsApp</a>
+</section>
+
+<footer>
+© 2026 OxyMag – Magazine & Digital Agency | RDC
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
